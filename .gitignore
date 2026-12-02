@@ -1,0 +1,25 @@
+# OS / Python
+.DS_Store
+__MACOSX/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw Olivetti images and face-containing generated artifacts
+olivettifaces.mat
+*.mat
+*.npy
+*.npz
+data/raw/
+Resultados_Eigenfaces_MA104/
+MA104_Eigenfaces_Investigacion_COMPLETA.html
+MA104_Eigenfaces_Investigacion_COMPLETA.md
+MA104_Eigenfaces_Investigacion_COMPLETA_files/
+
+# Local working material
+*.log
+*.tmp

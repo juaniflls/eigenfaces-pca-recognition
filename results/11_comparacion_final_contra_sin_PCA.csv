@@ -1,0 +1,3 @@
+﻿Familia,Configuración,Aciertos,Fotografías,Exactitud,F1 macro
+Con PCA · Eigenfaces,PCA 100 + SVM (C=0.1),78,80,0.975,0.9733333333333333
+Sin PCA · Referencia,Píxeles originales + SVM (C=1.0),78,80,0.975,0.9733333333333333
